@@ -21,8 +21,8 @@ const QUESTIONS = [
   },
   {
     id: "foreign_assets",
-    text: "Do you have specified foreign financial assets with a total value exceeding $200,000 (single) or $400,000 (married filing jointly) at year-end?",
-    hint: "This is a higher threshold than FBAR. Includes stocks, bonds, partnership interests, and financial accounts held outside the US.",
+    text: "Do you have specified foreign financial assets exceeding the Form 8938 thresholds for US taxpayers living abroad — $200,000 (single) / $400,000 (married filing jointly) on the last day of the year, OR $300,000 / $600,000 at any point during the year?",
+    hint: "These higher thresholds apply only if your tax home is abroad (e.g., living in Japan); the in-US thresholds are far lower. Note the separate \"any time during the year\" trigger — a mid-year peak can require filing even if your year-end balance is under the limit. Includes stocks, bonds, partnership interests, and financial accounts held outside the US.",
     options: [
       { label: "Yes", value: "yes" },
       { label: "No", value: "no" },
