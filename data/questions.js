@@ -10,8 +10,8 @@ const QUESTIONS = [
   },
   {
     id: "foreign_accounts",
-    text: "Do you have financial accounts outside Japan with a combined value that exceeded $10,000 at any point during the year?",
-    hint: "This includes bank accounts, brokerage accounts, mutual funds, and certain insurance policies held outside Japan.",
+    text: "Do you have financial accounts outside the United States — including any accounts in Japan — with a combined value that exceeded $10,000 at any point during the year?",
+    hint: "FBAR covers every account located outside the US, so your Japanese bank, brokerage, and mutual fund accounts all count. The $10,000 threshold is the combined peak across all your accounts at any moment during the year, not the year-end balance.",
     options: [
       { label: "Yes", value: "yes" },
       { label: "No", value: "no" },
