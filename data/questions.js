@@ -66,8 +66,8 @@ const QUESTIONS = [
   },
   {
     id: "wire_transfer",
-    text: "Do you send or receive international wire transfers exceeding 1 million yen (approximately $7,000)?",
-    hint: "Japanese banks report transfers over this amount to tax authorities.",
+    text: "Do you send or receive international wire transfers exceeding 1 million yen (roughly US$6,000–7,000, depending on the exchange rate)?",
+    hint: "The reporting trigger is the 1 million yen amount itself; the US dollar figure shifts with the exchange rate. Japanese banks report transfers over this amount to the tax authorities.",
     options: [
       { label: "Yes, regularly", value: "regular" },
       { label: "Yes, occasionally", value: "occasional" },
